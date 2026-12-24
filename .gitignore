@@ -1,0 +1,11 @@
+.env*
+.dev.vars*
+dist/
+private/
+catalogue.json
+node_modules/
+*.mp3
+*.wav
+*.m4a
+*.zip
+.DS_Store
